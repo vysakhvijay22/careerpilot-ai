@@ -1,15 +1,7 @@
 # CareerPilot AI
 
-Work in progress for a job-application assistant. The planned first workflow compares a CV with a job description, highlights matching experience and gaps, and prepares a draft for review.
+I started this after seeing `career-ops`. When I find a job I want to apply for, I usually read the job description, check which parts of my CV fit and write a draft from there. I want to make that part easier.
 
-## Project status
+The first version I have in mind takes a CV and a job description, pulls out matching examples from the CV and shows where I'm missing something. Then it puts together a short draft I can review.
 
-The public repository currently contains this project outline. A runnable workflow and example output are pending.
-
-## Planned first demo
-
-1. Load a fictional CV and job description.
-2. Show which requirements have supporting excerpts in the CV and which lack evidence.
-3. Produce a draft application summary for the candidate to review.
-
-The project was inspired by `career-ops`.
+This is still a project outline. I'll add a runnable example with a sample CV and job description once it's ready.
